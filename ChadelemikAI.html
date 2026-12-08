@@ -181,11 +181,13 @@ section {
     border: 1px solid #29294A;
     border-radius: 14px;
     transition: 0.25s;
+    min-height: 220px;
 }
 
 .card:hover {
     transform: translateY(-5px);
     border-color: #2F5BFF;
+    background: #191936;
 }
 
 .card-icon {
@@ -199,6 +201,14 @@ section {
     color: #8FA8FF;
     font-size: 21px;
     margin-bottom: 20px;
+}
+
+.card-category {
+    color: #718DFF;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 9px;
 }
 
 .card h3 {
@@ -238,6 +248,12 @@ footer {
 
 /* MOBILE */
 
+@media (max-width: 850px) {
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
 @media (max-width: 700px) {
     header {
         padding: 16px 20px;
@@ -274,13 +290,10 @@ footer {
 <body>
 
 <header>
-
     <div class="brand">
         <div class="brand-icon">C</div>
-
         <div class="brand-name">
-            CHADELEMIK
-            <span>AI</span>
+            CHADELEMIK <span>AI</span>
         </div>
     </div>
 
@@ -294,13 +307,11 @@ footer {
         <span class="status-dot"></span>
         Official
     </div>
-
 </header>
 
 <main>
 
     <div class="hero" id="home">
-
         <div class="tag">OFFICIAL PROJECT</div>
 
         <h1>CHADELEMIK <span>AI</span></h1>
@@ -314,58 +325,82 @@ footer {
         <a href="#projects" class="main-button">
             Исследовать
         </a>
-
     </div>
 
     <section id="projects">
 
-        <h2 class="section-title">Наши направления</h2>
+        <h2 class="section-title">Наши проекты</h2>
 
         <p class="section-description">
-            Идеи, технологии и творчество
+            Разработка, технологии и творчество
         </p>
 
         <div class="cards">
 
             <div class="card">
                 <div class="card-icon">◇</div>
-
-                <h3>Технологии</h3>
-
+                <div class="card-category">Game Development</div>
+                <h3>Open World</h3>
                 <p>
-                    Разработка новых цифровых решений
-                    и технологических проектов.
+                    Собственная трёхмерная игра,
+                    разрабатываемая на Three.js.
                 </p>
             </div>
 
             <div class="card">
                 <div class="card-icon">⌘</div>
-
-                <h3>Разработка</h3>
-
+                <div class="card-category">Telegram</div>
+                <h3>telegyou</h3>
                 <p>
-                    Программирование, эксперименты
-                    и создание собственных продуктов.
+                    Концепция модифицированного Telegram
+                    с дополнительными возможностями.
                 </p>
             </div>
 
             <div class="card">
-                <div class="card-icon">✦</div>
-
-                <h3>Инновации</h3>
-
+                <div class="card-icon">⌁</div>
+                <div class="card-category">Bot Development</div>
+                <h3>GholBot</h3>
                 <p>
-                    Новые идеи, концепции
-                    и творческие разработки.
+                    Собственный Telegram-бот
+                    с командами и функциями.
+                </p>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">▦</div>
+                <div class="card-category">Minecraft</div>
+                <h3>Very Criper</h3>
+                <p>
+                    Собственный игровой мир
+                    и развитие Minecraft-проекта.
+                </p>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">V</div>
+                <div class="card-category">Language</div>
+                <h3>Vercian</h3>
+                <p>
+                    Искусственный язык со своим
+                    словарём и системой письма.
+                </p>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">♫</div>
+                <div class="card-category">Music</div>
+                <h3>Music Projects</h3>
+                <p>
+                    Музыкальные композиции,
+                    EVLAV Records и ONcupSPORT.
                 </p>
             </div>
 
         </div>
-
     </section>
 
     <section class="about" id="about">
-
         <h2 class="section-title">О CHADELEMIK AI</h2>
 
         <p>
@@ -373,7 +408,6 @@ footer {
             проект, посвящённый разработке, экспериментам
             и созданию новых цифровых идей.
         </p>
-
     </section>
 
 </main>
