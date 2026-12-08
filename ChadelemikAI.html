@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>CHADELEMIK AI</title>
 
 <style>
@@ -105,7 +106,11 @@ nav a:hover {
     justify-content: center;
     text-align: center;
     background:
-        radial-gradient(ellipse at center, #171B43 0%, #0B0B14 65%);
+        radial-gradient(
+            ellipse at center,
+            #171B43 0%,
+            #0B0B14 65%
+        );
 }
 
 .tag {
@@ -176,12 +181,15 @@ section {
 }
 
 .card {
+    display: block;
     padding: 28px;
+    min-height: 220px;
     background: #151530;
     border: 1px solid #29294A;
     border-radius: 14px;
+    color: white;
+    text-decoration: none;
     transition: 0.25s;
-    min-height: 220px;
 }
 
 .card:hover {
@@ -246,7 +254,7 @@ footer {
     font-size: 13px;
 }
 
-/* MOBILE */
+/* RESPONSIVE */
 
 @media (max-width: 850px) {
     .cards {
@@ -290,8 +298,10 @@ footer {
 <body>
 
 <header>
+
     <div class="brand">
         <div class="brand-icon">C</div>
+
         <div class="brand-name">
             CHADELEMIK <span>AI</span>
         </div>
@@ -307,11 +317,15 @@ footer {
         <span class="status-dot"></span>
         Official
     </div>
+
 </header>
 
 <main>
 
+    <!-- HOME -->
+
     <div class="hero" id="home">
+
         <div class="tag">OFFICIAL PROJECT</div>
 
         <h1>CHADELEMIK <span>AI</span></h1>
@@ -325,7 +339,10 @@ footer {
         <a href="#projects" class="main-button">
             Исследовать
         </a>
+
     </div>
+
+    <!-- PROJECTS -->
 
     <section id="projects">
 
@@ -337,77 +354,124 @@ footer {
 
         <div class="cards">
 
-            <div class="card">
+            <!-- OPEN WORLD -->
+
+            <a class="card"
+               href="project.html?name=open-world">
+
                 <div class="card-icon">◇</div>
-                <div class="card-category">Game Development</div>
+
+                <div class="card-category">
+                    Game Development
+                </div>
+
                 <h3>Open World</h3>
+
                 <p>
                     Собственная трёхмерная игра,
                     разрабатываемая на Three.js.
                 </p>
-            </div>
 
-            <div class="card">
+            </a>
+
+            <!-- TELEYGOU -->
+
+            <a class="card"
+               href="project.html?name=telegyou">
+
                 <div class="card-icon">⌘</div>
-                <div class="card-category">Telegram</div>
+
+                <div class="card-category">
+                    Telegram
+                </div>
+
                 <h3>telegyou</h3>
+
                 <p>
                     Концепция модифицированного Telegram
                     с дополнительными возможностями.
                 </p>
-            </div>
 
-            <div class="card">
+            </a>
+
+            <!-- GHOLBOT -->
+
+            <a class="card"
+               href="project.html?name=gholbot">
+
                 <div class="card-icon">⌁</div>
-                <div class="card-category">Bot Development</div>
+
+                <div class="card-category">
+                    Bot Development
+                </div>
+
                 <h3>GholBot</h3>
+
                 <p>
                     Собственный Telegram-бот
                     с командами и функциями.
                 </p>
-            </div>
 
-            <div class="card">
+            </a>
+
+            <!-- VERY CRIPER -->
+
+            <a class="card"
+               href="project.html?name=very-criper">
+
                 <div class="card-icon">▦</div>
-                <div class="card-category">Minecraft</div>
+
+                <div class="card-category">
+                    Minecraft
+                </div>
+
                 <h3>Very Criper</h3>
+
                 <p>
                     Собственный игровой мир
                     и развитие Minecraft-проекта.
                 </p>
-            </div>
 
-            <div class="card">
-                <div class="card-icon">V</div>
-                <div class="card-category">Language</div>
-                <h3>Vercian</h3>
-                <p>
-                    Искусственный язык со своим
-                    словарём и системой письма.
-                </p>
-            </div>
+            </a>
 
-            <div class="card">
+            <!-- MUSIC -->
+
+            <a class="card"
+               href="project.html?name=music">
+
                 <div class="card-icon">♫</div>
-                <div class="card-category">Music</div>
+
+                <div class="card-category">
+                    Music
+                </div>
+
                 <h3>Music Projects</h3>
+
                 <p>
                     Музыкальные композиции,
                     EVLAV Records и ONcupSPORT.
                 </p>
-            </div>
+
+            </a>
 
         </div>
+
     </section>
 
+    <!-- ABOUT -->
+
     <section class="about" id="about">
-        <h2 class="section-title">О CHADELEMIK AI</h2>
+
+        <h2 class="section-title">
+            О CHADELEMIK AI
+        </h2>
 
         <p>
             CHADELEMIK AI — независимый технологический
             проект, посвящённый разработке, экспериментам
             и созданию новых цифровых идей.
         </p>
+
     </section>
 
 </main>
