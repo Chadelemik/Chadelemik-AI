@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CHADELEMIK AI</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #0B0B14;
+    color: #FFFFFF;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    width: 100%;
+    padding: 22px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #101020;
+    border-bottom: 1px solid #252540;
+}
+
+.logo {
+    font-size: 21px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: #2F5BFF;
+}
+
+nav {
+    display: flex;
+    gap: 28px;
+}
+
+nav a {
+    color: #B9B9D0;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+nav a:hover {
+    color: #8FA8FF;
+}
+
+.hero {
+    min-height: 510px;
+    padding: 100px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background:
+        radial-gradient(ellipse at center, #171B43 0%, #0B0B14 65%);
+}
+
+.tag {
+    color: #8FA8FF;
+    border: 1px solid #303C78;
+    padding: 9px 17px;
+    border-radius: 30px;
+    font-size: 12px;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-size: clamp(36px, 7vw, 65px);
+    margin-bottom: 20px;
+    letter-spacing: 2px;
+}
+
+.hero h1 span {
+    color: #4770FF;
+}
+
+.hero p {
+    color: #A7A7C0;
+    max-width: 550px;
+    line-height: 1.7;
+    font-size: 16px;
+}
+
+.main-button {
+    margin-top: 32px;
+    padding: 14px 28px;
+    border-radius: 9px;
+    background: #2F5BFF;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.main-button:hover {
+    background: #4770FF;
+    transform: translateY(-2px);
+}
+
+section {
+    padding: 75px 7%;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.section-description {
+    text-align: center;
+    color: #9292AD;
+    margin-bottom: 40px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.card {
+    padding: 28px;
+    background: #151530;
+    border: 1px solid #29294A;
+    border-radius: 14px;
+    transition: 0.25s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: #2F5BFF;
+}
+
+.card-icon {
+    width: 43px;
+    height: 43px;
+    border-radius: 10px;
+    background: #202B60;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #8FA8FF;
+    font-size: 21px;
+    margin-bottom: 20px;
+}
+
+.card h3 {
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #A1A1BB;
+    line-height: 1.6;
+    font-size: 14px;
+}
+
+.about {
+    background: #101020;
+    text-align: center;
+}
+
+.about p {
+    color: #A1A1BB;
+    max-width: 650px;
+    margin: auto;
+    line-height: 1.8;
+}
+
+footer {
+    padding: 28px 7%;
+    text-align: center;
+    border-top: 1px solid #252540;
+    color: #77778F;
+    font-size: 13px;
+}
+
+@media (max-width: 700px) {
+    header {
+        padding: 20px;
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    nav {
+        gap: 18px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero {
+        min-height: 430px;
+        padding: 65px 20px;
+    }
+
+    section {
+        padding: 55px 20px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">CHADELEMIK <span>AI</span></div>
+
+    <nav>
+        <a href="#home">Главная</a>
+        <a href="#projects">Проекты</a>
+        <a href="#about">О нас</a>
+    </nav>
+</header>
+
+<main>
+
+    <div class="hero" id="home">
+        <div class="tag">OFFICIAL PROJECT</div>
+
+        <h1>CHADELEMIK <span>AI</span></h1>
+
+        <p>
+            Your AI. Your Future.
+            <br>
+            Пространство технологий, идей и новых проектов.
+        </p>
+
+        <a href="#projects" class="main-button">
+            Исследовать
+        </a>
+    </div>
+
+    <section id="projects">
+        <h2 class="section-title">Наши направления</h2>
+
+        <p class="section-description">
+            Идеи, технологии и творчество
+        </p>
+
+        <div class="cards">
+
+            <div class="card">
+                <div class="card-icon">◇</div>
+                <h3>Технологии</h3>
+                <p>
+                    Разработка новых цифровых решений
+                    и технологических проектов.
+                </p>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">⌘</div>
+                <h3>Разработка</h3>
+                <p>
+                    Программирование, эксперименты
+                    и создание собственных продуктов.
+                </p>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">✦</div>
+                <h3>Инновации</h3>
+                <p>
+                    Новые идеи, концепции
+                    и творческие разработки.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <h2 class="section-title">О CHADELEMIK AI</h2>
+
+        <p>
+            CHADELEMIK AI — независимый технологический
+            проект, посвящённый разработке, экспериментам
+            и созданию новых цифровых идей.
+        </p>
+    </section>
+
+</main>
+
+<footer>
+    © 2026 CHADELEMIK AI. All rights reserved.
+</footer>
+
+</body>
+</html>
